@@ -1,0 +1,26 @@
+{
+    "id": "E351448F",
+    "path": "C:/Users/Administrator/OneDrive/Desktop/Projet1/tests/testthat/test-ndvi.R",
+    "project_path": "tests/testthat/test-ndvi.R",
+    "type": "r_source",
+    "hash": "4163901690",
+    "contents": "",
+    "dirty": false,
+    "created": 1779533978714.0,
+    "source_on_save": false,
+    "relative_order": 8,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "28,0",
+        "scrollLine": "7"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1779534152,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1779534152112,
+    "read_only": false,
+    "read_only_alternatives": []
+}
